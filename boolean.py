@@ -30,3 +30,31 @@ var_2_f = False
 
 var_resultado = ((var_1_t and var_2_f) or ((var_1_f or var_2_t) and (not var_2_f)))
 print('O resutadoda logica é {}'.format(var_resultado))
+
+A = False
+B = False
+regra = ((not A) and B) or ((not B) and A)
+print(A, B, regra)
+
+A = False
+B = True
+regra = ((not A) and B) or ((not B) and A)
+print(A, B, regra)
+
+A = True
+B = False
+regra = ((not A) and B) or ((not B) and A)
+print(A, B, regra)
+
+A = True
+B = True
+regra = ((not A) and B) or ((not B) and A)
+print(A, B, regra)
+
+
+A1 = True
+B1 = True
+C1 = True
+D1 = True
+regra_a =(not ((A1 and (not C1))) or ( B1 or D1) and ( C1 and ( not D1)))
+print('exercicio: ',A1,B1,C1,D1, regra_a)
